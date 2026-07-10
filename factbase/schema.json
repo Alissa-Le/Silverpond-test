@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/ai-market-fact.schema.json",
+  "title": "AI / Computer Vision Market Fact",
+  "description": "A single fact extracted from a source report, structured so researchers or product teams can query market segments, industries, growth figures, adoption statistics, deployment types, and key findings.",
+  "type": "object",
+  "required": ["id", "source_id", "category", "metric", "finding"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique, stable slug for this fact, e.g. 'gvr-market-size-2024'.",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Key into sources.json identifying which report this fact came from."
+    },
+    "category": {
+      "type": "string",
+      "description": "The kind of fact, used as the primary query axis.",
+      "enum": [
+        "market_size",
+        "growth_forecast",
+        "market_segment_share",
+        "deployment_type",
+        "regional_share",
+        "industry_adoption",
+        "investment",
+        "labor_market",
+        "productivity",
+        "workforce_impact",
+        "robotics",
+        "key_finding"
+      ]
+    },
+    "metric": {
+      "type": "string",
+      "description": "Short human-readable name of what is being measured, e.g. 'Global computer vision market size'."
+    },
+    "value": {
+      "type": ["number", "null"],
+      "description": "Numeric value of the fact, if it has one (e.g. 19.82, 78, 15.77). Null for purely qualitative findings."
+    },
+    "unit": {
+      "type": ["string", "null"],
+      "description": "Unit for 'value', e.g. 'USD billion', 'percent', 'percentage points', 'thousand units', 'count', 'USD million'."
+    },
+    "period": {
+      "type": ["string", "null"],
+      "description": "Year or year range the fact applies to, e.g. '2024', '2025-2030', '2013-2024'."
+    },
+    "region": {
+      "type": ["string", "null"],
+      "description": "Geographic scope of the fact, e.g. 'Global', 'United States', 'Asia Pacific'."
+    },
+    "industry": {
+      "type": ["string", "null"],
+      "description": "Industry / end-user vertical the fact applies to, e.g. 'Manufacturing', 'Technology', 'Healthcare'."
+    },
+    "segment_type": {
+      "type": ["string", "null"],
+      "description": "The kind of market/organizational segment being broken out, e.g. 'component', 'application', 'deployment', 'business_function', 'product'."
+    },
+    "segment_name": {
+      "type": ["string", "null"],
+      "description": "The specific segment value, e.g. 'Hardware', 'Edge', 'Marketing and sales'."
+    },
+    "finding": {
+      "type": "string",
+      "description": "Full, self-contained sentence describing the fact, safe to display standalone."
+    },
+    "context": {
+      "type": ["string", "null"],
+      "description": "Section/subsection of the source this fact was drawn from, e.g. '4.3 Investment > Corporate Investment'."
+    },
+    "tags": {
+      "type": "array",
+      "description": "Freeform keywords for additional filtering, e.g. ['generative-ai', 'yoy-growth'].",
+      "items": { "type": "string" },
+      "default": []
+    }
+  }
+}
