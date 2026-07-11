@@ -70,9 +70,13 @@
       "type": "string",
       "description": "Full, self-contained sentence describing the fact, safe to display standalone."
     },
-    "context": {
+    "section": {
       "type": ["string", "null"],
-      "description": "Section/subsection of the source this fact was drawn from, e.g. '4.3 Investment > Corporate Investment'."
+      "description": "Section/subsection heading of the source this fact was drawn from, e.g. '4.3 Investment > Corporate Investment'."
+    },
+    "quote": {
+      "type": ["string", "null"],
+      "description": "A short sentence or passage extracted verbatim from the source that supports this fact, for verification/traceability. Null only when no single passage cleanly supports the fact (e.g. it is derived from a chart with no accompanying prose)."
     },
     "tags": {
       "type": "array",

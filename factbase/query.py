@@ -61,7 +61,7 @@ def matches(entry, args):
         return False
     if args.keyword:
         haystack = " ".join(str(entry.get(f, "")) for f in
-                             ("metric", "finding", "context", "segment_name", "industry", "region"))
+                             ("metric", "finding", "quote", "section", "segment_name", "industry", "region"))
         if args.keyword.lower() not in haystack.lower():
             return False
     return True
@@ -85,7 +85,12 @@ def format_table(results, sources):
                 meta_bits.append(f"{label}={entry[key]}")
         if meta_bits:
             print("  " + ", ".join(meta_bits))
-        print(f"  source: {src.get('title', entry['source_id'])} ({src.get('url', 'n/a')})")
+        if entry.get("quote"):
+            print(textwrap.fill(f'quote: "{entry["quote"]}"', width=100,
+                                 initial_indent="  ", subsequent_indent="  "))
+        section = entry.get("section")
+        print(f"  source: {src.get('title', entry['source_id'])}"
+              f"{' — ' + section if section else ''} ({src.get('url', 'n/a')})")
         print()
     print(f"{len(results)} fact(s) matched.")
 
@@ -100,7 +105,7 @@ def main():
     parser.add_argument("--segment-name", dest="segment_name", help="Filter by segment_name, e.g. 'Edge', 'Hardware'")
     parser.add_argument("--period", help="Filter by exact period string, e.g. '2024' or '2025-2030'")
     parser.add_argument("--tag", help="Filter by tag, e.g. 'generative-ai'")
-    parser.add_argument("--keyword", help="Case-insensitive substring search across metric/finding/context/region/industry/segment")
+    parser.add_argument("--keyword", help="Case-insensitive substring search across metric/finding/quote/section/region/industry/segment")
     parser.add_argument("--format", choices=["table", "json"], default="table", help="Output format (default: table)")
     parser.add_argument("--list-categories", action="store_true", help="List valid category values and exit")
     parser.add_argument("--list-sources", action="store_true", help="List source_id values and exit")
