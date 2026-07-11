@@ -24,7 +24,7 @@ Full metadata (publisher, URL, publication date) for each is in [`sources.json`]
   (a verbatim passage supporting the fact, for verification), and `tags`.
   `source_id` links every fact back to `sources.json`.
 - **`sources.json`** — registry of the four source reports.
-- **`build_facts.py`** — contains the curated list of 108 facts extracted from
+- **`build_facts.py`** — contains the curated list of 112 facts extracted from
   the four reports, and a validator that checks every entry against
   `schema.json` before writing `facts.json`. Run this after adding or editing
   facts.

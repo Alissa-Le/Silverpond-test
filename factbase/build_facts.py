@@ -473,6 +473,49 @@ FACTS = [
                "reporting negative consequences from gen AI use. Forty-seven percent say their "
                "organizations have experienced at least one consequence, compared with 44 percent "
                "in early 2024."),
+    fact("mck-genai-risk-mitigation-top3", MCK, "key_finding",
+         "Most commonly mitigated gen AI risks",
+         "Organizations are increasingly likely to say they are actively managing risks related to inaccuracy, cybersecurity, and intellectual property infringement — the three gen-AI-related risks most commonly reported to have caused negative consequences.",
+         period="2023-2024", region="Global",
+         section="Organizations are addressing more gen-AI-related risks",
+         quote="Respondents are more likely than in early 2024 to say their organizations are "
+               "actively managing risks related to inaccuracy, cybersecurity, and intellectual "
+               "property infringement (Exhibit 3)—three of the gen-AI-related risks that "
+               "respondents most commonly say have caused negative consequences for their "
+               "organizations.",
+         tags=["risk-mitigation", "generative-ai"]),
+    fact("mck-genai-risk-categories-tracked", MCK, "key_finding",
+         "Taxonomy of gen AI risks organizations track",
+         "McKinsey's survey tracks organizational mitigation efforts across 13 categories of gen-AI-related risk: inaccuracy, cybersecurity, intellectual property infringement, regulatory compliance, personal/individual privacy, explainability, workforce/labor displacement, equity and fairness, organizational reputation, national security, physical safety, environmental impact, and political stability.",
+         period="2023-2024", region="Global",
+         section="Organizations are addressing more gen-AI-related risks",
+         quote="Gen-AI-related risks that organizations are working to mitigate: Inaccuracy, "
+               "Cybersecurity, Intellectual property infringement, Regulatory compliance, "
+               "Personal/individual privacy, Explainability, Workforce/labor displacement, Equity "
+               "and fairness, Organizational reputation, National security, Physical safety, "
+               "Environmental impact, Political stability, None of the above.",
+         tags=["risk-mitigation", "generative-ai"]),
+    fact("mck-larger-orgs-risk-mitigation", MCK, "key_finding",
+         "Risk mitigation gap by company size",
+         "Respondents at larger organizations report mitigating more gen-AI-related risks than respondents at other organizations, particularly cybersecurity and privacy risks, but are no more likely to address risks relating to the accuracy or explainability of AI outputs.",
+         period="2024", region="Global",
+         section="Organizations are addressing more gen-AI-related risks",
+         quote="Respondents at larger organizations report mitigating more risks than respondents "
+               "from other organizations do. They are much more likely than others to say their "
+               "organizations are managing potential cybersecurity and privacy risks, for example, "
+               "but they are not any more likely to be addressing risks relating to the accuracy "
+               "or explainability of AI outputs.",
+         tags=["risk-mitigation", "generative-ai"]),
+    fact("mck-human-in-the-loop", MCK, "key_finding",
+         "Human-in-the-loop mechanisms for validating gen AI outputs",
+         "Companies that report capturing value from gen AI are rewiring their business processes to embed gen AI solutions while incorporating human-in-the-loop mechanisms to validate models and outputs and mitigate associated risks.",
+         period="2024", region="Global",
+         section="Best practices for adoption and scaling can enable value > McKinsey commentary (Bryce Hall)",
+         quote="In addition, companies that report capturing value from gen AI are \"rewiring\" "
+               "their business processes to effectively embed gen AI solutions while appropriately "
+               "incorporating human-in-the-loop mechanisms to validate models and outputs and "
+               "effectively mitigating risks associated with the technology.",
+         tags=["human-in-the-loop", "governance", "generative-ai"]),
     fact("mck-adoption-best-practices", MCK, "key_finding",
          "Adoption of gen AI scaling best practices",
          "Fewer than one-third of respondents report their organizations are following most of 12 gen AI adoption and scaling best practices, and fewer than one in five are tracking well-defined KPIs.",
