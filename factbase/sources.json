@@ -1,0 +1,34 @@
+{
+  "stanford_ai_index_2025_ch4": {
+    "title": "Artificial Intelligence Index Report 2025 — Chapter 4: Economy",
+    "publisher": "Stanford HAI (Institute for Human-Centered Artificial Intelligence)",
+    "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf",
+    "publication_date": "2025-04",
+    "type": "research_report_pdf",
+    "notes": "Chapter 4 (Economy) covers AI labor demand, investment, corporate adoption, and robot deployments. Cites Lightcast, LinkedIn, Quid, McKinsey, and the International Federation of Robotics as underlying data sources."
+  },
+  "mckinsey_state_of_ai_2025": {
+    "title": "The State of AI: How Organizations Are Rewiring to Capture Value",
+    "publisher": "McKinsey & Company (QuantumBlack)",
+    "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/2025/the-state-of-ai-how-organizations-are-rewiring-to-capture-value_final.pdf",
+    "publication_date": "2025-03",
+    "type": "research_report_pdf",
+    "notes": "Based on the McKinsey Global Survey on AI, fielded July 16–31, 2024, with 1,491 participants across 101 nations."
+  },
+  "mordor_cv_market": {
+    "title": "Computer Vision Market Size & Share Analysis — Growth Trends and Forecast (2026 - 2031)",
+    "publisher": "Mordor Intelligence",
+    "url": "https://www.mordorintelligence.com/industry-reports/computer-vision-market",
+    "publication_date": "2026-03-06",
+    "type": "market_research_webpage",
+    "notes": "Study period 2020-2031, forecast base years 2026-2031. Page reports it was last updated 2026-03-06."
+  },
+  "grandview_cv_market": {
+    "title": "Computer Vision Market Size, Share & Trends Report, 2030",
+    "publisher": "Grand View Research",
+    "url": "https://www.grandviewresearch.com/industry-analysis/computer-vision-market",
+    "publication_date": "2024-10",
+    "type": "market_research_webpage",
+    "notes": "Base year 2024, forecast period 2025-2030. Page reports a 'Last Updated' date of May 2026."
+  }
+}
